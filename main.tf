@@ -70,7 +70,6 @@ resource "aws_subnet" "private" {
 ##############
 # NAT Gateway
 ##############
-
 locals {
   nat_gateway_count = var.single_nat_gateway ? 1 : var.one_nat_gateway_per_az ? length(var.azs) : 0
 }
